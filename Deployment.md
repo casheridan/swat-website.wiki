@@ -14,4 +14,4 @@
   **There is still some things that can make the deployment process easier and automated, should be looked into.**
 
 ### Deprecated
-As of right now this process is deprecated, deployment has been made automated through GitHub Actions. A test site will be built when a PR is created with the changes on the PR, this should be used for testing. Once the PR is approved and merged then it will automatically deploy to the live site so there is no need for this previous process unless GitHub Actions is not working properly. If this is the case contact Christian Sheridan.
+As of right now this process is deprecated, deployment has been made automated through GitHub Actions. A test site will be built when a PR is created with the changes on the PR, this should be used for testing. Once the PR is approved and merged then it will automatically deploy to the live site so there is no need for this previous process unless GitHub Actions is not working properly. If this is the case contact Christian Sheridan. For documentation and auditing purposes, please perform steps 7-9 as to keep the site up to date.
